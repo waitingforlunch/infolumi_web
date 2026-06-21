@@ -1,49 +1,306 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko">
+
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+    <title>Infolumi — 학술 출판의 처음과 끝</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css"> 
-    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.css">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="images/favicon-dark.svg">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="pages.css">
 </head>
-<body>
 
-    <header> 
-        <div class="logo">
-            <div>
-                <img src="./logo.png" alt="logo">
-            </div>
+<body>
+    <!-- ============ HEADER ============ -->
+    <header id="header">
+        <div class="header-inner">
+            <a class="brand" href="#top" aria-label="Infolumi">
+                <img src="images/logo-horizontal.svg" alt="Infolumi">
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="service.html">Service</a></li>
+                    <li><a href="journal.html">Journal</a></li>
+                    <li><a class="nav-cta" href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
         </div>
-        <nav>
-            <ul>
-                <li class="active">
-                    <a href="#">Home</a>
-                </li>
-                <li>
-                    <a href="#">About</a>
-                </li>
-                <li>
-                    <a href="#">Service</a>
-                </li>
-                <li>
-                    <a href="#">Contact</a>
-                </li>
-            </ul>
-        </nav>
     </header>
 
-    <section class="hero-section">
-        <div class="content">
-            <div class="title">Illuminating the way for your journal</div>
-            <div class="call-to-action">Contact us</div>
+    <main id="top">
+        <!-- ============ HERO ============ -->
+        <section class="hero wrap" data-screen-label="Hero">
+            <div class="hero-block">
+                <h1 class="hero-headline" data-reveal>학술지의 전문적인 출판과 운영을 지원하는 <span data-comment-anchor="bbab906699-span">Scientific&nbsp;Editing</span> 전문 기업.</h1>
+                <div class="hero-lead">
+                    <p data-reveal data-reveal-delay="2">
+                        국내 최초로 원고편집의 개념을 도입한 이래, 논문 투고부터 심사와 출판,
+                        국내외 DB 등재까지. 학술지가 세계 연구자들의 곁에 더 가까이 닿도록 설계합니다.
+                    </p>
+                    <a class="hero-link" href="service.html" data-reveal data-reveal-delay="3">서비스 자세히 보기 <span class="arr">↓</span></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ METRICS ============ -->
+        <div class="wrap">
+            <div class="metrics" data-reveal>
+                <div class="metric">
+                    <div class="num"><span class="count" data-to="2009" data-plain>2009</span></div>
+                    <div class="lbl mono">설립 / Founded</div>
+                </div>
+                <div class="metric">
+                    <div class="num"><span class="count" data-to="92">0</span><span class="suf">종</span></div>
+                    <div class="lbl mono">원고 교정 / Editing</div>
+                </div>
+                <div class="metric">
+                    <div class="num"><span class="count" data-to="17">0</span><span class="suf">종</span></div>
+                    <div class="lbl mono">종합 관리 / Coordination</div>
+                </div>
+                <div class="metric">
+                    <div class="num"><span class="count" data-to="17">0</span><span class="suf">년</span></div>
+                    <div class="lbl mono">전문 노하우 / Experience</div>
+                </div>
+            </div>
         </div>
-        <div class="image">
+
+        <!-- ============ ABOUT ============ -->
+        <section class="block wrap" id="about" data-screen-label="About" data-comment-anchor="6fba27b6eb-section">
+            <div class="sec-head">
+                <span class="mono" data-reveal>(01) — About</span>
+            </div>
+            <div class="about-grid">
+                <div class="copy">
+                    <h3 data-reveal>국내 최초로 원고편집을<br>도입한 학술 편집 전문 기업.</h3>
+                    <p data-reveal data-reveal-delay="1" style="font-family: Pretendard; font-weight: 500">
+                        인포루미는 국내에 <span class="hl" style="font-family: &quot;Helvetica Neue&quot;">Manuscript Editing</span> 개념을 처음 도입하여
+                        학술지와 연구자를 위한 전문 편집 서비스를 제공해 왔습니다. 현재는 원고편집, 학술지 운영 지원 등 학술지 발간 과정을 지원하고 있습니다.
+                    </p>
+                    <p data-reveal data-reveal-delay="2" style="font-family: &quot;Helvetica Neue&quot;; font-weight: 500">
+                        전 직원이 국내외 <span class="hl">Science Editing</span> 관련 교육과 자격을 갖추고 있으며,
+                        편집 전문성과 운영 경험을 바탕으로 학술지의 품질 향상과 안정적인 운영을 돕고 있습니다.
+                    </p>
+                    <div class="creds" data-reveal data-reveal-delay="2">
+                        <span>BELS</span><span>U. Chicago</span><span>AMWA</span><span>KMEC</span><span>CSE</span><span>EASE</span><span>ALPSP</span><span>ISMTE</span>
+                    </div>
+                </div>
+                <div class="media media-network" data-reveal data-reveal-delay="1" style="aspect-ratio:1/1">
+                    <img src="images/research-network.jpg" alt="Research network — 학술 논문의 지식 연결망">
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ APPROACH (hover-reveal list) ============ -->
+        <section class="block wrap" id="approach" data-screen-label="Approach">
+            <div class="sec-head">
+                <span class="mono" data-reveal>(02) — Approach</span>
+            </div>
+            <div class="approach-list">
+                <div class="approach-row" data-reveal>
+                    <div class="row-main">
+                        <span class="r-idx">A—01</span>
+                        <span class="r-head"><span class="r-title">Expertise</span><span class="r-kr">전문성</span></span>
+                        <span class="r-detail"><p>전 직원이 Science Editing 관련 교육과 자격을 갖추고 있으며, 국내외 학술단체 활동과 연구 참여를 통해 전문성을 지속적으로 발전시키고 있습니다. 정확하고 일관된 편집 서비스를 바탕으로 연구성과가 효과적으로 전달될 수 있도록 돕습니다.</p></span>
+                    </div>
+                </div>
+                <div class="approach-row" data-reveal>
+                    <div class="row-main">
+                        <span class="r-idx">A—02</span>
+                        <span class="r-head"><span class="r-title">Quality</span><span class="r-kr">품질</span></span>
+                        <span class="r-detail"><p>AMA 스타일을 비롯한 국제 출판 기준에 기반해 체계적인 원고 편집과 품질 관리를 수행합니다. 정확성과 일관성이 곧 학술지의 신뢰입니다.</p></span>
+                    </div>
+                </div>
+                <div class="approach-row" data-reveal>
+                    <div class="row-main">
+                        <span class="r-idx">A—03</span>
+                        <span class="r-head"><span class="r-title">Impact</span><span class="r-kr">임팩트</span></span>
+                        <span class="r-detail"><p>학술지의 정확성·신뢰성과 국제적 가시성 향상을 위한 맞춤형 솔루션으로, 각 저널이 세계 연구자들에게 더 가까이 닿도록 돕습니다.</p></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ TIMELINE ============ -->
+        <section class="block wrap" id="history" data-screen-label="History">
+            <div class="sec-head">
+                <span class="mono" data-reveal>(03) — History</span>
+                <h2 data-reveal data-reveal-delay="1">연혁 · Since 2009</h2>
+            </div>
+            <div class="timeline">
+                <div class="tl-row" data-reveal>
+                    <div class="tl-year">2009<span class="sub">Founded</span></div>
+                    <div class="tl-body">
+                        <h4>설립</h4>
+                        <p>국제 수준의 원고편집(Manuscript Editing)을 구현하며 국내 학술지 발전에 기여하기 시작했습니다.</p>
+                    </div>
+                </div>
+                <div class="tl-row" data-reveal>
+                    <div class="tl-year">2009<span class="sub">— 2013</span></div>
+                    <div class="tl-body">
+                        <h4>한국과학기술단체총연합회 시범사업 선정</h4>
+                        <p>"학술지 국제화지원 시범사업"의 원고편집 부문 전문회사로 선정되었습니다.</p>
+                    </div>
+                </div>
+                <div class="tl-row" data-reveal>
+                    <div class="tl-year">2012</div>
+                    <div class="tl-body">
+                        <h4>학술지 목록 웹 데이터베이스 구축</h4>
+                        <p>과총 지원 "학술지 목록 웹 데이터베이스 구축" 프로젝트를 수행했습니다.</p>
+                    </div>
+                </div>
+                <div class="tl-row" data-reveal>
+                    <div class="tl-year">2013</div>
+                    <div class="tl-body">
+                        <h4>차세대 학술지 지원 로드맵 연구</h4>
+                        <p>한국연구재단 "국내 학술지 발전을 위한 차세대 학술지 지원 로드맵 수립 연구"에 참여했습니다.</p>
+                    </div>
+                </div>
+                <div class="tl-row" data-reveal>
+                    <div class="tl-year">2020</div>
+                    <div class="tl-body">
+                        <h4>의학학술지 평가항목 작성</h4>
+                        <p>대한의학학술지편집인협의회 "의학학술지 평가항목" 작성 프로젝트를 수행했습니다.</p>
+                    </div>
+                </div>
+                <div class="tl-row" data-reveal>
+                    <div class="tl-year">2022</div>
+                    <div class="tl-body">
+                        <h4>우수기술기업 인증서 획득</h4>
+                        <p>이크레더블 기술가치평가를 통해 우수기술기업 인증서를 획득했습니다.</p>
+                    </div>
+                </div>
+                <div class="tl-row now" data-reveal>
+                    <div class="tl-year">2026<span class="sub">Now</span></div>
+                    <div class="tl-body">
+                        <h4>원고편집 90여 종 · 종합관리 17종</h4>
+                        <p>생의학·공학·어학 분야 90여 종 학술지의 원고편집과 17종 학술지의 종합관리를 담당하고 있습니다.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ SERVICES ============ -->
+        <section class="block wrap" id="service" data-screen-label="Service">
+            <div class="sec-head">
+                <span class="mono" data-reveal>(04) — Service</span>
+                <h2 data-reveal data-reveal-delay="1">주요 서비스</h2>
+            </div>
+            <div class="svc">
+                <div class="svc-row" data-reveal>
+                    <div class="idx">S—01</div>
+                    <div class="title">Manuscript Editing<span class="kr">원고편집</span></div>
+                    <div class="desc">AMA 스타일을 중심으로 각 학술지의 특성에 맞추어 교정합니다. 중심단어(MeSH)·참고문헌·표·그림 형식부터 연구 및 출판 윤리까지 검토하는, 국제화와 DB 등재의 핵심 인프라입니다.</div>
+                    <div class="tags"><span>AMA Style</span><span>MeSH</span><span>참고문헌 점검</span><span>출판 윤리</span></div>
+                </div>
+                <div class="svc-row" data-reveal>
+                    <div class="idx">S—02</div>
+                    <div class="title">Journal Coordination<span class="kr">학술지 운영</span></div>
+                    <div class="desc">온라인 투고 시스템 관리, KCI·과총 등 국내 학술 DB 업로드, 투고·출판 현황 리포트와 인용 분석까지 학술지 운영 전반을 체계적으로 관리합니다.</div>
+                    <div class="tags"><span>투고 시스템</span><span>출판 관리</span><span>DB 업로드</span><span>Impact 리포트</span></div>
+                </div>
+                <div class="svc-row" data-reveal>
+                    <div class="idx">S—03</div>
+                    <div class="title">Journal Consulting<span class="kr">전략 컨설팅</span></div>
+                    <div class="desc">학술지 현황 진단을 바탕으로 KCI·Web of Science·Scopus·PMC 등 국내외 DB 등재 전략을 수립하고, 규정·정책 정비와 성장 로드맵을 제시합니다.</div>
+                    <div class="tags"><span>DB 등재 전략</span><span>정책 컨설팅</span><span>성장 전략</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ JOURNALS / CLIENTS ============ -->
+        <section class="journals" id="journal" data-screen-label="Journal">
+            <div class="block wrap" style="padding-top:clamp(3.5rem, 6.5vw, 6rem)">
+                <div class="sec-head">
+                    <span class="mono" data-reveal>(05) — Journal</span>
+                    <h2 data-reveal data-reveal-delay="1">Our Clients</h2>
+                </div>
+            </div>
+            <div class="marquee" data-reveal>
+                <div class="mq-track">
+                    <span>Kidney Research and Clinical Practice</span><span>Cancer Research and Treatment</span><span>Clinics in Orthopedic Surgery</span><span>Asian Spine Journal</span><span>Endocrinology and Metabolism</span><span>Annals of Surgical Treatment and Research</span>
+                    <span>Kidney Research and Clinical Practice</span><span>Cancer Research and Treatment</span><span>Clinics in Orthopedic Surgery</span><span>Asian Spine Journal</span><span>Endocrinology and Metabolism</span><span>Annals of Surgical Treatment and Research</span>
+                </div>
+            </div>
+            <div class="marquee rev" data-reveal>
+                <div class="mq-track">
+                    <span>Diabetes Metabolism Journal</span><span>Intestinal Research</span><span>Journal of Chest Surgery</span><span>Annals of Coloproctology</span><span>Osong Public Health Research Perspective</span><span>Clinical Transplantation and Research</span>
+                    <span>Diabetes Metabolism Journal</span><span>Intestinal Research</span><span>Journal of Chest Surgery</span><span>Annals of Coloproctology</span><span>Osong Public Health Research Perspective</span><span>Clinical Transplantation and Research</span>
+                </div>
+            </div>
+            <div class="block wrap" style="padding-bottom:clamp(3.5rem, 7vw, 6rem)">
+                <div class="clients-grid">
+                    <div class="client-card" data-reveal>
+                        <span class="role">01 / 원고 교정</span>
+                        <div class="big-num"><span class="count" data-to="92">0</span><span class="suf">종</span></div>
+                        <ul>
+                            <li>Kidney Research and Clinical Practice</li>
+                            <li>Annals of Surgical Treatment and Research</li>
+                            <li>Clinics in Orthopedic Surgery</li>
+                            <li>Asian Spine Journal</li>
+                            <li>Cancer Research and Treatment</li>
+                            <li>Endocrinology and Metabolism</li>
+                        </ul>
+                    </div>
+                    <div class="client-card" data-reveal data-reveal-delay="1">
+                        <span class="role">02 / 종합 관리</span>
+                        <div class="big-num"><span class="count" data-to="17">0</span><span class="suf">종</span></div>
+                        <ul>
+                            <li>Diabetes Metabolism Journal</li>
+                            <li>Intestinal Research</li>
+                            <li>Journal of Chest Surgery</li>
+                            <li>Clinical Transplantation and Research</li>
+                            <li>Annals of Coloproctology</li>
+                            <li>Osong Public Health Research Perspective</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="clients-foot" data-reveal>
+                    <a class="pill-ghost" href="journal.html" style="font-size: 13px">전체 보기
+→</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ CTA BAND ============ -->
+        <section class="cta-band wrap" id="contact" data-screen-label="Contact">
+            <span class="eyebrow mono" data-reveal>(06) — Get in touch</span>
+            <h2 data-reveal data-reveal-delay="1">국제 수준의 학술 출판을 위해</h2>
+            <a class="cta" href="mailto:office@infolumi.co.kr" data-reveal data-reveal-delay="2">
+                office@infolumi.co.kr <span class="dot"></span>
+            </a>
+        </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer>
+        <div class="wrap">
+            <div class="foot-grid">
+                <div class="foot-col foot-brand">
+                    <img src="images/logo-horizontal-reversed.svg" alt="Infolumi">
+                </div>
+                <div class="foot-col">
+                    <h4>Contact</h4>
+                    <a href="tel:+82317090918">031-709-0918</a>
+                    <a href="mailto:office@infolumi.co.kr">office@infolumi.co.kr</a>
+                    <a href="https://www.infolumi.co.kr">www.infolumi.co.kr</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Address</h4>
+                    <p>경기도 성남시 분당구<br>장미로 48번길 10, 245호</p>
+                </div>
+            </div>
+            <div class="foot-bottom">
+                <span class="mono mono-sm">ⓒ 2026 Infolumi. All rights reserved.</span>
+            </div>
         </div>
-    </section>
+    </footer>
+
+    <script src="app.js"></script>
 </body>
+
 </html>

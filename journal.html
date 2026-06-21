@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Journal — Infolumi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.css">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="images/favicon-dark.svg">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="pages.css">
+</head>
+
+<body>
+    <header id="header">
+        <div class="header-inner">
+            <a class="brand" href="index.html" aria-label="Infolumi"><img src="images/logo-horizontal.svg" alt="Infolumi"></a>
+            <nav>
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="service.html">Service</a></li>
+                    <li><a class="active" href="journal.html">Journal</a></li>
+                    <li><a class="nav-cta" href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- page hero -->
+        <section class="page-hero wrap" data-screen-label="Journal Hero">
+            <span class="ph-eyebrow mono" data-reveal>Journal — Our Clients</span>
+            <h1 data-reveal data-reveal-delay="1">2009년부터 함께해 온<br>학술지들.</h1>
+            <p class="kr-sub" data-reveal data-reveal-delay="2" style="font-weight: 500">
+                의학·이학·공학 전 분야에 걸쳐 90여 종의 학술지와 함께합니다.
+                각 저널이 세계 연구자들에게 닿는 길을 곁에서 함께 만들어 왔습니다.
+            </p>
+        </section>
+
+        <!-- marquee -->
+        <section class="journals" style="border-top:none">
+            <div class="marquee" data-reveal style="border-top:1px solid var(--line)">
+                <div class="mq-track">
+                    <span>Cancer Research and Treatment</span><span>Kidney Research and Clinical Practice</span><span>Diabetes and Metabolism Journal</span><span>Clinics in Orthopedic Surgery</span><span>Ultrasonography</span><span>Gut & Liver</span><span>Asian Spine Journal</span>
+                    <span>Cancer Research and Treatment</span><span>Kidney Research and Clinical Practice</span><span>Diabetes and Metabolism Journal</span><span>Clinics in Orthopedic Surgery</span><span>Ultrasonography</span><span>Gut & Liver</span><span>Asian Spine Journal</span>
+                </div>
+            </div>
+            <div class="marquee rev" data-reveal>
+                <div class="mq-track">
+                    <span>Journal of the Korean Medical Association</span><span>Annals of Coloproctology</span><span>Endocrinology and Metabolism</span><span>Clinical Endoscopy</span><span>Science Editing</span><span>Intestinal Research</span><span>Journal of Chest Surgery</span>
+                    <span>Journal of the Korean Medical Association</span><span>Annals of Coloproctology</span><span>Endocrinology and Metabolism</span><span>Clinical Endoscopy</span><span>Science Editing</span><span>Intestinal Research</span><span>Journal of Chest Surgery</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 01 editing / 02 coordination summary -->
+        <section class="jrnl-block wrap" data-screen-label="Editing 92">
+            <div class="jrnl-head">
+                <div class="figure" data-reveal><span class="count" data-to="92">0</span><span class="suf">종</span></div>
+                <div class="label" data-reveal data-reveal-delay="1">
+                    <span class="role">원고 교정 — Manuscript Editing</span>
+                    AMA 스타일 기반의 국제 수준 원고편집을 진행하는 학술지입니다.
+                </div>
+            </div>
+        </section>
+
+        <section class="jrnl-block wrap" data-screen-label="Coordination 17">
+            <div class="jrnl-head">
+                <div class="figure" data-reveal><span class="count" data-to="17">0</span><span class="suf">종</span></div>
+                <div class="label" data-reveal data-reveal-delay="1">
+                    <span class="role">종합 관리 — Journal Coordination</span>
+                    투고 시스템 운영부터 DB 등재·분석까지 전 과정을 관리하는 학술지입니다.
+                </div>
+            </div>
+        </section>
+
+        <!-- full client directory -->
+        <section class="wrap" data-screen-label="Directory">
+            <div class="sec-head" style="margin-top:clamp(2rem,5vw,4rem)">
+                <span class="mono" data-reveal>(03) — Full List</span>
+                <h2 data-reveal data-reveal-delay="1">전체 학술지 <span style="color:var(--ink-45);font-weight:400">92종+</span></h2>
+            </div>
+            <p class="blurb" data-reveal style="color:var(--ink-70);line-height:1.7;max-width:52ch;font-size:clamp(1rem,1.4vw,1.15rem);margin:0 0 clamp(1.5rem,3vw,2.5rem);font-weight:500">
+                의학·이학·공학 전 분야에 걸쳐 함께해 온 학술지를 분야별로 정리했습니다.
+            </p>
+            <nav class="dir-nav" aria-label="분야별 바로가기">
+                <div class="dir-nav-track">
+                    <a href="#cat-0" data-dir-link="cat-0">내과계</a>
+                    <a href="#cat-1" data-dir-link="cat-1">외과계</a>
+                    <a href="#cat-2" data-dir-link="cat-2">소아·산과계</a>
+                    <a href="#cat-3" data-dir-link="cat-3">신경계</a>
+                    <a href="#cat-4" data-dir-link="cat-4">안과·이비인후과계</a>
+                    <a href="#cat-5" data-dir-link="cat-5">정형·성형</a>
+                    <a href="#cat-6" data-dir-link="cat-6">영상·진단·병리</a>
+                    <a href="#cat-7" data-dir-link="cat-7">응급의학</a>
+                    <a href="#cat-8" data-dir-link="cat-8">종합·융합</a>
+                    <a href="#cat-9" data-dir-link="cat-9">간호·치의·교육·보건 관련</a>
+                    <a href="#cat-10" data-dir-link="cat-10">이학</a>
+                    <a href="#cat-11" data-dir-link="cat-11">공학</a>
+                    <a href="#cat-12" data-dir-link="cat-12">기타</a>
+                </div>
+            </nav>
+            <div class="directory">
+                <div class="dir-cat" id="cat-0" data-reveal>
+                    <div class="dir-cat-head">
+                        <span class="dir-cat-field">의학</span>
+                        <div class="dir-cat-name">내과계<span class="en">Internal Medicine</span></div>
+                        <div class="dir-cat-count">15 journals</div>
+                    </div>
+                    <ul class="dir-journals">
+                        <li class="dir-j">
+                            <span class="jn">Acute and Critical Care</span>
+                            <span class="org">대한중환자의학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Annals of Geriatric Medicine and Research</span>
+                            <span class="org">대한노인병학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Cancer Research and Treatment</span>
+                            <span class="org">대한암학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Cardiovascular Prevention and Pharmacotherapy</span>
+                            <span class="org">대한심뇌혈관질환예방학회</span>
+                        </li>
+                        <li class="dir-j is-coord">
+                            <span class="jn">Diabetes and Metabolism Journal</span>
+                            <span class="org">대한당뇨병학회</span>
+                            <span class="tag-coord">Journal Coordination</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Endocrinology and Metabolism</span>
+                            <span class="org">대한내분비학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Gut &amp; Liver</span>
+                            <span class="org">대한소화기연합</span>
+                        </li>
+                        <li class="dir-j is-coord">
+                            <span class="jn">Intestinal Research</span>
+                            <span class="org">대한장연구학회</span>
+                            <span class="tag-coord">Journal Coordination</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Journal of Cardiovascular Imaging</span>
+                            <span class="org">한국심초음파학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Journal of Obesity &amp; Metabolic Syndrome</span>
+                            <span class="org">대한비만학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Journal of The Korean Society of Clinical Toxicology</span>
+                            <span class="org">대한임상독성학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Kidney Research and Clinical Practice</span>
+                            <span class="org">대한신장학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Korean Journal of Family Medicine</span>
+                            <span class="org">대한가정의학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Radiation Oncology Journal</span>
+                            <span class="org">대한방사선종양학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Tuberculosis and Respiratory Diseases</span>
+                            <span class="org">대한결핵및호흡기학회</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="dir-cat" id="cat-1" data-reveal>
+                    <div class="dir-cat-head">
+                        <span class="dir-cat-field">의학</span>
+                        <div class="dir-cat-name">외과계<span class="en">Surgery</span></div>
+                        <div class="dir-cat-count">10 journals</div>
+                    </div>
+                    <ul class="dir-journals">
+                        <li class="dir-j">
+                            <span class="jn">Annals of Clinical Nutrition and Metabolism</span>
+                            <span class="org">대한외과대사영양학회</span>
+                        </li>
+                        <li class="dir-j is-coord">
+                            <span class="jn">Annals of Coloproctology</span>
+                            <span class="org">대한대장항문학회</span>
+                            <span class="tag-coord">Journal Coordination</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Annals of Surgical Treatment and Research</span>
+                            <span class="org">대한외과학회</span>
+                        </li>
+                        <li class="dir-j is-coord">
+                            <span class="jn">Clinical Transplantation and Research</span>
+                            <span class="org">대한이식학회</span>
+                            <span class="tag-coord">Journal Coordination</span>
+                        </li>
+                        <li class="dir-j is-coord">
+                            <span class="jn">Journal of Acute Care Surgery</span>
+                            <span class="org">대한외상중환자외과학회</span>
+                            <span class="tag-coord">Journal Coordination</span>
+                        </li>
+                        <li class="dir-j is-coord">
+                            <span class="jn">Journal of Chest Surgery</span>
+                            <span class="org">대한심장혈관흉부외과학회</span>
+                            <span class="tag-coord">Journal Coordination</span>
+                        </li>
+                        <li class="dir-j is-coord">
+                            <span class="jn">Journal of Minimally Invasive Surgery</span>
+                            <span class="org">대한내시경로봇외과학회</span>
+                            <span class="tag-coord">Journal Coordination</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Journal of the Korean Society of Geriatric Neurosurgery</span>
+                            <span class="org">대한노인신경외과학회</span>
+                        </li>
+                        <li class="dir-j is-coord">
+                            <span class="jn">Journal of Trauma &amp; Injury</span>
+                            <span class="org">대한외상학회</span>
+                            <span class="tag-coord">Journal Coordination</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Korean Journal of Clinical Oncology</span>
+                            <span class="org">대한종양외과학회</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="dir-cat" id="cat-2" data-reveal>
+                    <div class="dir-cat-head">
+                        <span class="dir-cat-field">의학</span>
+                        <div class="dir-cat-name">소아·산과계<span class="en">Pediatrics &amp; Obstetrics</span></div>
+                        <div class="dir-cat-count">08 journals</div>
+                    </div>
+                    <ul class="dir-journals">
+                        <li class="dir-j">
+                            <span class="jn">Advances in Pediatric Surgery</span>
+                            <span class="org">대한소아외과학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Annals of Child Neurology</span>
+                            <span class="org">대한소아신경학회</span>
+                        </li>
+                        <li class="dir-j is-coord">
+                            <span class="jn">Archives of Pediatric Critical Care</span>
+                            <span class="org">대한소아중환자의학회</span>
+                            <span class="tag-coord">Journal Coordination</span>
+                        </li>
+                        <li class="dir-j is-coord">
+                            <span class="jn">Childhood Kidney Diseases</span>
+                            <span class="org">대한소아신장학회</span>
+                            <span class="tag-coord">Journal Coordination</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Clinical and Experimental Reproductive Medicine</span>
+                            <span class="org">대한생식의학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Clinical Endoscopy</span>
+                            <span class="org">대한소화기내시경학회</span>
+                        </li>
+                        <li class="dir-j is-coord">
+                            <span class="jn">Neonatal Medicine</span>
+                            <span class="org">대한신생아학회</span>
+                            <span class="tag-coord">Journal Coordination</span>
+                        </li>
+                        <li class="dir-j is-coord">
+                            <span class="jn">Perinatology</span>
+                            <span class="org">대한주산의학회</span>
+                            <span class="tag-coord">Journal Coordination</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="dir-cat" id="cat-3" data-reveal>
+                    <div class="dir-cat-head">
+                        <span class="dir-cat-field">의학</span>
+                        <div class="dir-cat-name">신경계<span class="en">Neurology</span></div>
+                        <div class="dir-cat-count">04 journals</div>
+                    </div>
+                    <ul class="dir-journals">
+                        <li class="dir-j">
+                            <span class="jn">Encephalitis</span>
+                            <span class="org">대한뇌염·뇌염증학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Journal of Geriatric Neurology</span>
+                            <span class="org">대한노인신경의학회</span>
+                        </li>
+                        <li class="dir-j is-coord">
+                            <span class="jn">Journal of Neurocritical Care</span>
+                            <span class="org">대한신경집중치료학회</span>
+                            <span class="tag-coord">Journal Coordination</span>
+                        </li>
+                        <li class="dir-j is-coord">
+                            <span class="jn">Research in Vestibular Science</span>
+                            <span class="org">대한평형의학회</span>
+                            <span class="tag-coord">Journal Coordination</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="dir-cat" id="cat-4" data-reveal>
+                    <div class="dir-cat-head">
+                        <span class="dir-cat-field">의학</span>
+                        <div class="dir-cat-name">안과·이비인후과계<span class="en">Ophthalmology &amp; ENT</span></div>
+                        <div class="dir-cat-count">03 journals</div>
+                    </div>
+                    <ul class="dir-journals">
+                        <li class="dir-j">
+                            <span class="jn">Clinical and Experimental Otorhinolaryngology</span>
+                            <span class="org">대한이비인후과학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Insights in Cataract and Refractive Surgery</span>
+                            <span class="org">한국백내장굴절수술학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Korean Journal of Ophthalmology</span>
+                            <span class="org">대한안과학회</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="dir-cat" id="cat-5" data-reveal>
+                    <div class="dir-cat-head">
+                        <span class="dir-cat-field">의학</span>
+                        <div class="dir-cat-name">정형·성형<span class="en">Orthopedics &amp; Plastic Surgery</span></div>
+                        <div class="dir-cat-count">09 journals</div>
+                    </div>
+                    <ul class="dir-journals">
+                        <li class="dir-j">
+                            <span class="jn">Archives of Aesthetic Plastic Surgery</span>
+                            <span class="org">대한미용성형학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Archives of Craniofacial Surgery</span>
+                            <span class="org">대한두개안면성형외과학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Archives of Hand and Microsurgery</span>
+                            <span class="org">대한수부외과학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Asian Spine Journal</span>
+                            <span class="org">대한척추외과학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Clinics in Orthopedic Surgery</span>
+                            <span class="org">대한정형외과학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Clinics in Shoulder and Elbow</span>
+                            <span class="org">대한견주관절의학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Journal of Musculoskeletal Trauma</span>
+                            <span class="org">대한정형외상학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Journal of Wound Management and Research</span>
+                            <span class="org">대한창상학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Korean Journal of Sports Medicine</span>
+                            <span class="org">대한스포츠의학회</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="dir-cat" id="cat-6" data-reveal>
+                    <div class="dir-cat-head">
+                        <span class="dir-cat-field">의학</span>
+                        <div class="dir-cat-name">영상·진단·병리<span class="en">Imaging &amp; Pathology</span></div>
+                        <div class="dir-cat-count">06 journals</div>
+                    </div>
+                    <ul class="dir-journals">
+                        <li class="dir-j">
+                            <span class="jn">Journal of Electrodiagnosis and Neuromuscular Diseases</span>
+                            <span class="org">대한근전도전기진단의학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Journal of Laboratory Medicine and Quality Assurance</span>
+                            <span class="org">대한진단검사정도관리협회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Journal of Pathology and Translational Medicine</span>
+                            <span class="org">대한병리학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Journal of Radiation Protection and Research</span>
+                            <span class="org">대한방사선방어학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Korean Journal of Interventional Radiology</span>
+                            <span class="org">대한인터벤션영상의학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Ultrasonography</span>
+                            <span class="org">대한초음파의학회</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="dir-cat" id="cat-7" data-reveal>
+                    <div class="dir-cat-head">
+                        <span class="dir-cat-field">의학</span>
+                        <div class="dir-cat-name">응급의학<span class="en">Emergency Medicine</span></div>
+                        <div class="dir-cat-count">04 journals</div>
+                    </div>
+                    <ul class="dir-journals">
+                        <li class="dir-j is-coord">
+                            <span class="jn">Clinical and Experimental Emergency Medicine</span>
+                            <span class="org">대한응급의학회</span>
+                            <span class="tag-coord">Journal Coordination</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Journal of EMS Medicine</span>
+                            <span class="org">대한응급의료지도의사협의회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Journal of the Korean Society of Emergency Medicine</span>
+                            <span class="org">대한응급의학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Pediatric Emergency Medicine Journal</span>
+                            <span class="org">대한소아응급의학회</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="dir-cat" id="cat-8" data-reveal>
+                    <div class="dir-cat-head">
+                        <span class="dir-cat-field">의학</span>
+                        <div class="dir-cat-name">종합·융합<span class="en">General &amp; Convergence</span></div>
+                        <div class="dir-cat-count">08 journals</div>
+                    </div>
+                    <ul class="dir-journals">
+                        <li class="dir-j">
+                            <span class="jn">Ewha Medical Journal</span>
+                            <span class="org">이화여대 의과대학</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Healthcare Informatics Research</span>
+                            <span class="org">대한의료정보학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Journal of the Korean Medical Association</span>
+                            <span class="org">대한의사협회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Journal of Yeungnam Medical Science</span>
+                            <span class="org">영남대학교 의과대학</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Kosin Medical Journal</span>
+                            <span class="org">고신대학교</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Organoid</span>
+                            <span class="org">오가노이드학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Precision and Future Medicine</span>
+                            <span class="org">성균관대학교 의과대학</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Soonchunhyang Medical Science</span>
+                            <span class="org">순천향대학교 의과대학</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="dir-cat" id="cat-9" data-reveal>
+                    <div class="dir-cat-head">
+                        <span class="dir-cat-field">의학</span>
+                        <div class="dir-cat-name">간호·치의·교육·보건 관련<span class="en">Nursing · Dentistry · Education · Public Health</span></div>
+                        <div class="dir-cat-count">15 journals</div>
+                    </div>
+                    <ul class="dir-journals">
+                        <li class="dir-j">
+                            <span class="jn">Child Health Nursing Research</span>
+                            <span class="org">한국아동간호학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Journal of Korean Academy of Nursing</span>
+                            <span class="org">한국간호과학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Journal of Korean Academy of Nursing Administration</span>
+                            <span class="org">한국간호행정학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Korean Journal of Adult Nursing</span>
+                            <span class="org">한국성인간호학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Women's Health Nursing</span>
+                            <span class="org">한국여성건강간호학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Restorative Dentistry &amp; Endodontics</span>
+                            <span class="org">대한치과보존학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Korean Journal of Veterinary Research</span>
+                            <span class="org">대한수의학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Journal of Educational Evaluation for Health Professions</span>
+                            <span class="org">한국보건의료인국가시험원</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Korean Journal of Medical Education</span>
+                            <span class="org">한국의학교육학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Korean Medical Education Review</span>
+                            <span class="org">연세대학교 의과대학</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Korean Journal of Legal Medicine</span>
+                            <span class="org">대한법의학회</span>
+                        </li>
+                        <li class="dir-j is-coord">
+                            <span class="jn">Parasites, Hosts and Diseases</span>
+                            <span class="org">대한기생충학·열대의학회</span>
+                            <span class="tag-coord">Journal Coordination</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Annals of Occupational and Environmental Medicine</span>
+                            <span class="org">대한작업환경의학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Health Policy and Management</span>
+                            <span class="org">한국보건행정학회</span>
+                        </li>
+                        <li class="dir-j is-coord">
+                            <span class="jn">Osong Public Health and Research Perspectives</span>
+                            <span class="org">질병관리청</span>
+                            <span class="tag-coord">Journal Coordination</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="dir-cat" id="cat-10" data-reveal>
+                    <div class="dir-cat-head">
+                        <span class="dir-cat-field">이학</span>
+                        <div class="dir-cat-name">이학<span class="en">Natural Science</span></div>
+                        <div class="dir-cat-count">04 journals</div>
+                    </div>
+                    <ul class="dir-journals">
+                        <li class="dir-j">
+                            <span class="jn">ALGAE</span>
+                            <span class="org">한국조류학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Animals Systematics, Evolution and Diversity</span>
+                            <span class="org">한국동물분류학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Clinical Nutrition Research</span>
+                            <span class="org">한국임상영양학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Korean Journal of Plant Taxonomy</span>
+                            <span class="org">한국식물분류학회</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="dir-cat" id="cat-11" data-reveal>
+                    <div class="dir-cat-head">
+                        <span class="dir-cat-field">공학</span>
+                        <div class="dir-cat-name">공학<span class="en">Engineering</span></div>
+                        <div class="dir-cat-count">05 journals</div>
+                    </div>
+                    <ul class="dir-journals">
+                        <li class="dir-j">
+                            <span class="jn">Human-Centric Computing and Information Sciences</span>
+                            <span class="org">한국컴퓨터산업협회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">International Journal of Fuzzy Logic &amp; Intelligent Systems</span>
+                            <span class="org">한국지능시스템학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Journal of Computing Science &amp; Engineering</span>
+                            <span class="org">한국정보과학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Journal of Electromagnetic Engineering &amp; Science</span>
+                            <span class="org">한국전자파학회</span>
+                        </li>
+                        <li class="dir-j">
+                            <span class="jn">Journal of Information Processing Systems</span>
+                            <span class="org">한국정보처리학회</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="dir-cat" id="cat-12" data-reveal>
+                    <div class="dir-cat-head">
+                        <span class="dir-cat-field">기타</span>
+                        <div class="dir-cat-name">기타<span class="en">Others</span></div>
+                        <div class="dir-cat-count">01 journals</div>
+                    </div>
+                    <ul class="dir-journals">
+                        <li class="dir-j">
+                            <span class="jn">Science Editing</span>
+                            <span class="org">한국과학학술지편집인협의회</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- closing cta -->
+        <section class="cta-band wrap" data-screen-label="CTA">
+            <span class="eyebrow mono" data-reveal>Next</span>
+            <h2 data-reveal data-reveal-delay="1">학술지 문의</h2>
+            <a class="cta" href="contact.html" data-reveal data-reveal-delay="2">문의하기 <span class="dot"></span></a>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wrap">
+            <div class="foot-grid">
+                <div class="foot-col foot-brand">
+                    <img src="images/logo-horizontal-reversed.svg" alt="Infolumi">
+                </div>
+                <div class="foot-col">
+                    <h4>Contact</h4>
+                    <a href="tel:+82317090918">031-709-0918</a>
+                    <a href="mailto:office@infolumi.co.kr">office@infolumi.co.kr</a>
+                    <a href="https://www.infolumi.co.kr">www.infolumi.co.kr</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Address</h4>
+                    <p>경기도 성남시 분당구<br>장미로 48번길 10, 245호</p>
+                </div>
+            </div>
+            <div class="foot-bottom">
+                <span class="mono mono-sm">ⓒ 2026 Infolumi. All rights reserved.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
